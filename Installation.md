@@ -18,5 +18,5 @@ BiocManager::install("GDCRNATools", version = "devel")
 To install the development version, please update your R and Biocondutor to the latest version and run:
 ```
 install.packages(devtools)
-devtools::install_github('rli012/GDCRNATools', force = T)
+devtools::install_github('rli012/GDCRNATools')
 ```
